@@ -1,0 +1,23 @@
+[package]
+name = "mathcore-sero-studio"
+version = "1.0.0"
+edition = "2021"
+description = "Dedicated desktop control center for the Wolfram MathCore board: one-click flash, per-exercise live dashboard, CSV recording and session replay."
+license = "MIT"
+repository = "https://github.com/SeRoMechatronic/MathCore-SeRo-Studio"
+
+[[bin]]
+name = "mathcore_studio"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.29"
+egui_plot = "0.29"
+serialport = "4"
+crossbeam-channel = "0.5"
+anyhow = "1"
+chrono = "0.4"
+
+[profile.release]
+opt-level = 3
+strip = true
